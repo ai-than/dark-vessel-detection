@@ -170,7 +170,7 @@ def test_the_sampler_is_asked_in_degrees_however_the_scene_is_projected() -> Non
 
     into_degrees = Transformer.from_crs(WORKING_CRS, DEGREES, always_xy=True)
     expected = [into_degrees.transform(x, y) for x, y in POSITIONS]
-    assert layers.asked == pytest.approx(expected)
+    assert np.asarray(layers.asked) == pytest.approx(np.asarray(expected))
     assert all(8.0 < lon < 16.0 and 54.0 < lat < 58.0 for lon, lat in layers.asked)
 
 
