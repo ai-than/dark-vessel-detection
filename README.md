@@ -2,14 +2,14 @@
 
 **Detecting undeclared vessels with deep learning on Sentinel-1 SAR, fused with AIS over Danish waters.**
 
-[![CI](https://github.com/esamoun/dark-vessel-detection/actions/workflows/ci.yml/badge.svg)](https://github.com/esamoun/dark-vessel-detection/actions/workflows/ci.yml)
+[![CI](https://github.com/ai-than/dark-vessel-detection/actions/workflows/ci.yml/badge.svg)](https://github.com/ai-than/dark-vessel-detection/actions/workflows/ci.yml)
 
 **Status: complete.** v1.0.0, released 2026-09-04. Not under active development; issues are
 still read.
 
-[![189 detections over the northern Kattegat, 40 of them undeclared](docs/figures/map-kattegat.png)](https://esamoun.github.io/dark-vessel-detection/)
+[![189 detections over the northern Kattegat, 40 of them undeclared](docs/figures/map-kattegat.png)](https://ai-than.github.io/dark-vessel-detection/)
 
-**[See the detections on a live map](https://esamoun.github.io/dark-vessel-detection/).** The chain
+**[See the detections on a live map](https://ai-than.github.io/dark-vessel-detection/).** The chain
 ran over 50 Sentinel-1 acquisitions of the northern Kattegat, 49 of which carried at least one
 detection: 189 detections in all, matched against AIS, 40 of them undeclared. Static page, no
 backend.
