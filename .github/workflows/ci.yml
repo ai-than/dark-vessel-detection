@@ -49,15 +49,16 @@ jobs:
     name: test (python ${{ matrix.python-version }})
     runs-on: ubuntu-latest
     strategy:
-      # Report both versions. If 3.13 breaks, the 3.11 result is still worth having.
+      # Report every version. If one breaks, the others' results are still worth having.
       fail-fast: false
       matrix:
-        # The floor the package declares, and the version the development machine runs. The two
-        # legs do not test the same dependencies: rasterio and numpy now require >= 3.12, so the
-        # 3.11 leg backsolves to an older stack (rasterio 1.4.4 against 1.5.1). That is the point
-        # — requires-python claims 3.11, and this is what checks the claim — but it also means
-        # the 3.11 leg can go red on resolution rather than on code. See docs/decisions.md.
-        python-version: ["3.11", "3.13"]
+        # The floor the package declares, the version the development machine runs, and the
+        # newest release. The legs do not test the same dependencies: rasterio and numpy now
+        # require >= 3.12, so the 3.11 leg backsolves to an older stack (rasterio 1.4.4 against
+        # 1.5.1). That is the point — requires-python claims 3.11, and this is what checks the
+        # claim — but it also means the 3.11 leg can go red on resolution rather than on code.
+        # See docs/decisions.md.
+        python-version: ["3.11", "3.13", "3.14"]
     steps:
       - uses: actions/checkout@v7
 

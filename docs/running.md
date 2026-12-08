@@ -217,4 +217,4 @@ export and recorded here rather than asserted in a test that could not fail.
 
 Both run on every push and pull request, from
 [`.github/workflows/ci.yml`](../.github/workflows/ci.yml): the same two commands, not a second
-definition of them. Lint runs on Python 3.11; the tests run on 3.11 and 3.13.
+definition of them. Lint runs on Python 3.11; the tests run on 3.11, 3.13 and 3.14.

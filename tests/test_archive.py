@@ -6,6 +6,7 @@ from, and the geometry it was cut at — the two things whose loss produces an a
 loads, still trains and answers a different question from the one it is asked.
 """
 
+import pickle
 from pathlib import Path
 
 import numpy as np
@@ -83,9 +84,9 @@ def test_an_interrupted_write_leaves_the_archive_that_was_already_there(tmp_path
 
     broken = archive(count=3)
     # An array of things that cannot be pickled fails inside the write rather than before it,
-    # which is the case the atomic move exists for.
+    # which is the case the atomic move exists for. Python 3.14 reports it as a PicklingError.
     object.__setattr__(broken, "crops", np.full((3, 8, 8), lambda: None, dtype=object))
-    with pytest.raises((ValueError, TypeError, AttributeError)):
+    with pytest.raises((ValueError, TypeError, AttributeError, pickle.PicklingError)):
         broken.write(path)
 
     assert len(Archive.read(path)) == 2
