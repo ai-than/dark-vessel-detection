@@ -193,7 +193,7 @@ detections. F1 0.836 against 0.807.
 any anchor, in either anchor set, which pointed at the RPN's foreground IoU threshold rather than
 at anchor geometry or sampler batch size. Two rungs had failed in the region that hypothesis
 describes and neither had tested it, because the five rungs were fixed before the census that
-produced it. [Issue #24](https://github.com/esamoun/dark-vessel-detection/issues/24) is the rung
+produced it. [Issue #24](https://github.com/ai-than/dark-vessel-detection/issues/24) is the rung
 that did, and **the hypothesis does not hold.**
 
 Dropping the threshold to 0.3 gives 1019 more ships a genuine match and roughly doubles the
@@ -975,7 +975,7 @@ wrote docs/map/detections.geojson
 wrote docs/map/index.html
 ```
 
-It is published at **https://esamoun.github.io/dark-vessel-detection/**, served by GitHub Pages
+It is published at **https://ai-than.github.io/dark-vessel-detection/**, served by GitHub Pages
 from `main` and the `docs/` folder; the site root redirects to it.
 [`docs/map/index.html`](docs/map/index.html) is the page and
 [`docs/map/detections.geojson`](docs/map/detections.geojson) is the export behind it, which QGIS

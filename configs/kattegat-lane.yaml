@@ -227,7 +227,7 @@ map:
   # vessel candidates with no way back to how they were found is a claim a reader cannot check.
   source:
     by: Eithan Samoun
-    url: https://github.com/esamoun/dark-vessel-detection
+    url: https://github.com/ai-than/dark-vessel-detection
 
 # What `darkvessel analyse` reads the accumulated layer with, and where it writes the answer.
 # The last stage of the chain and the only one whose output is prose, which is why its settings

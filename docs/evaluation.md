@@ -113,7 +113,7 @@ Two honest deductions from that number before anything is built on it.
 
 What this points at is **score calibration** rather than detection capacity. That was written on
 2026-08-26 as the second independent line of evidence pointing at the region
-[issue #24](https://github.com/esamoun/dark-vessel-detection/issues/24) describes, the first being
+[issue #24](https://github.com/ai-than/dark-vessel-detection/issues/24) describes, the first being
 the anchor census, and issue #24 has since been run and has **refuted** the reading. Lowering the
 RPN's foreground threshold to 0.3 did not sharpen the calibration; it left precision at 0.75
 unchanged at 0.850 and cost recall. The observation above stands; the explanation attached to it

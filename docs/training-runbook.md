@@ -35,7 +35,7 @@ and naming only the first gives an empty held-out split that nothing would repor
 
 No GPU, no internet needed:
 
-    !git clone -q https://github.com/esamoun/dark-vessel-detection.git /kaggle/working/repo
+    !git clone -q https://github.com/ai-than/dark-vessel-detection.git /kaggle/working/repo
     !cd /kaggle/working/repo && pip install -e '.[detector]'
     !cd /kaggle/working/repo && python3 notebooks/anchor_census.py
 
@@ -171,7 +171,7 @@ Its value is not in any config yet, deliberately. It comes out of this session, 
 `rpn_batch_size_per_image: 32` came out of session 0 — and this one costs no GPU quota either.
 Same setup as session 0 above, same dataset, same three lines:
 
-    !git clone -q https://github.com/esamoun/dark-vessel-detection.git /kaggle/working/repo
+    !git clone -q https://github.com/ai-than/dark-vessel-detection.git /kaggle/working/repo
     !cd /kaggle/working/repo && pip install -e '.[detector]'
     !cd /kaggle/working/repo && python3 notebooks/anchor_census.py
 
